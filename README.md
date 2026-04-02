@@ -19,6 +19,7 @@ Mechanical Engineer turned AI Systems Architect. 8 years in industrial product d
 | [changelog-doc-agent](https://github.com/iamtechnoana/changelog-doc-agent) | AI documentation agent: generates user guides from Linear issues, changelogs from releases, QA reports comparing docs vs live UI. RAG-enhanced with human-in-the-loop approval. |
 | [kiosk-bracket-design](https://github.com/iamtechnoana/kiosk-bracket-design) | Generative design pipeline: physics simulation → surrogate model (Gradient Boosting) → differential evolution optimization → parametric CAD output with FEA validation. |
 | [paving-design-system](https://github.com/iamtechnoana/paving-design-system) | AI-powered paving design: Stable Diffusion + ControlNet renders, algorithmic pattern generation, BOM calculator, DXF export, Streamlit web UI. |
+| [propflow-bridge](https://github.com/iamtechnoana/propflow-bridge) | No-code AI agent integration: automated Airtable → Voiceflow Knowledge Base sync via Make.com. Real estate property data kept live for RAG-powered agent responses. |
 
 ## Tech Stack
 
@@ -26,11 +27,11 @@ Mechanical Engineer turned AI Systems Architect. 8 years in industrial product d
 
 **Backend:** Python, FastAPI, Celery, SQLite/PostgreSQL, Alembic
 
-**Automation:** n8n, Playwright, Power Automate Desktop
+**Automation:** n8n, Make.com, Playwright, Power Automate Desktop
 
 **Engineering:** FreeCAD, SciPy optimization, CalculiX (FEA), NumPy
 
-**Integrations:** Amazon SP-API, Walmart, Shopify, Microsoft Graph, Linear, GitHub API, Mintlify
+**Integrations:** Amazon SP-API, Walmart, Shopify, Microsoft Graph, Linear, GitHub API, Mintlify, Airtable, Voiceflow
 
 **DevOps:** Docker, pytest, ruff, mypy
 
