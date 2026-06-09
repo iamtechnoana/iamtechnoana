@@ -14,6 +14,7 @@ Mechanical Engineer turned AI Systems Architect. 8 years in industrial product d
 
 | Project | What it does |
 |---------|-------------|
+| [fusion360-mcp](https://github.com/iamtechnoana/fusion360-mcp) | MCP server that controls Autodesk Fusion 360 via its Python API — create sketches, extrude geometry, set parameters, export STEP/STL from any AI client (Claude, Cursor, Codex). |
 | [product-matching-system](https://github.com/iamtechnoana/product-matching-system) | 4-stage product matching pipeline (EAN → title parsing → scoring → AI fallback) for mapping supplier titles to a catalog of 3,000+ products. 237 tests, zero false positive auto-accepts. |
 | [ecommerce-order-processing](https://github.com/iamtechnoana/ecommerce-order-processing) | 4 autonomous Python agents orchestrated by n8n. Amazon, Walmart, Shopify, 35+ vendor portals, Dynamics GP ERP — full order lifecycle automation. |
 | [changelog-doc-agent](https://github.com/iamtechnoana/changelog-doc-agent) | AI documentation agent: generates user guides from Linear issues, changelogs from releases, QA reports comparing docs vs live UI. RAG-enhanced with human-in-the-loop approval. |
@@ -29,7 +30,7 @@ Mechanical Engineer turned AI Systems Architect. 8 years in industrial product d
 
 **Automation:** n8n, Make.com, Playwright, Power Automate Desktop
 
-**Engineering:** FreeCAD, SciPy optimization, CalculiX (FEA), NumPy
+**Engineering:** FreeCAD, Fusion 360, SciPy optimization, CalculiX (FEA), NumPy
 
 **Integrations:** Amazon SP-API, Walmart, Shopify, Microsoft Graph, Linear, GitHub API, Mintlify, Airtable, Voiceflow
 
@@ -39,4 +40,5 @@ Mechanical Engineer turned AI Systems Architect. 8 years in industrial product d
 
 I build systems meant to be handed off and operated independently — not one-off scripts.
 
-Available for freelance projects on [Upwork](https://www.upwork.com).
+[Portfolio](https://speckled-treatment-3e3.notion.site/Portfolio-English-e37adb7dcf8a82c6b2d5017facfd4c12) · [LinkedIn](https://www.linkedin.com/in/gozde-eraslan/) · [Upwork](https://www.upwork.com/freelancers/bertalanffylabs?viewMode=1)
+
